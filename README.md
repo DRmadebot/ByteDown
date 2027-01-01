@@ -2,7 +2,7 @@
   <img src="docs/logo.png" alt="bytedown logo: open jaws with arrow-shaped teeth" width="200">
 </p>
 
-<h1 align="center">bytedown</h1>
+<h1 align="center">ByteDown</h1>
 
 <p align="center">
   A concurrent command-line download manager written in Rust, built on Tokio and Reqwest.
@@ -21,6 +21,10 @@
 <!-- Add a demo GIF here once recorded:
 <p align="center"><img src="docs/demo.gif" alt="bytedown downloading, pausing and resuming files" width="720"></p>
 -->
+
+<p align="center">
+  <img src="docs/screenshot.png" alt="bytedown welcome screen with its logo, save and settings paths, and command list" width="720">
+</p>
 
 ---
 
