@@ -16,6 +16,7 @@ chrono = "0.4"
 dirs = "6"
 serde = { version = "1", features = ["derive"] }
 toml = "0.8"
+eframe = "0.38.1"
 
 [[bin]]
 name = "bytedown"
