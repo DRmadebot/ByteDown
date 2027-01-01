@@ -124,6 +124,7 @@ Quote any URL that contains `&`, or your shell will split it.
 | `history` | Show past downloads |
 | `help` or `?` | Show the command list |
 | `quit` | Exit immediately, stopping any running downloads |
+| `list` | Show this session's downloads |
 
 ### Where files are saved
 
@@ -591,7 +592,6 @@ The download tests use a small local TCP server, so they need no internet access
 
 ## Known limitations
 
-- The help screen lists `list`, but the command is not handled yet and prints `Unknown command`. Use `history`.
 - Run one instance at a time. Starting another marks the first one's unfinished rows as `interrupted`.
 - Interrupted downloads are not restarted automatically. Use `resume <ID>`.
 - A paused download keeps its worker, so pausing as many downloads as there are workers stalls the queue.
